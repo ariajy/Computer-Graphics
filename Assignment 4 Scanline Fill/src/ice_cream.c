@@ -1,5 +1,5 @@
 /*
-    Name: Jingyu Wang
+    Name: Aria
     Description: This is the implementation of the ice cream drawing program for Assignment 4. 
     It creates a simple image of an ice cream cone with a scoop on top using polygons. 
     The cone is represented as a triangle and the scoop is approximated as a semicircle using multiple triangles. 

@@ -1,5 +1,5 @@
 /*
-    Name: Jingyu Wang
+    Name: Aria
     Descrption: This is the implementation of polygon functions for Assignment 4. 
     It includes creating, freeing, initializing, setting, clearing, copying, printing, 
     normalizing, and drawing polygons. The drawing functions include basic outline drawing, scanline fill, and gradient fill. The code uses the scanline algorithm for filling polygons and handles both simple and triangle-specific cases.

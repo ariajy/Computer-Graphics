@@ -1,5 +1,5 @@
 /*
-Name: Jingyu Wang
+Name: Aria
 Description: This is the implementation of the logo drawing program for Assignment 4.
 It creates a simple logo image featuring an icy shard with a frost aura using polygons.
 The program defines the shapes and colors, applies gradient fills, and saves the resulting image as a

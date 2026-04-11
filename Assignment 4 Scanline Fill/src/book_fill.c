@@ -1,5 +1,5 @@
 /*
-Name: Jingyu Wang
+Name: Aria
 Description: This is the implementation of the book cover drawing program for Assignment 4.
 */
 
